@@ -1,10 +1,12 @@
+> Documento histórico do Kit 06. Para uso da versão atual, consulte o README principal e o guia de comandos.
+
 # Apollo Update Manager — v1.0.0 (Kit 06 — preparação de instalação)
 
 Aplicativo Python/Windows para verificar o ZIP de atualização do Apollo Desktop na origem, baixar **somente quando o pacote mudou**, retomar uma transferência interrompida, extrair em uma pasta temporária e publicar na pasta local `C:\Apollo\Atualiza`.
 
 > **A versão 1.0.0 ainda requer compilação e homologação do instalador no Windows.** O download, a extração e a detecção do pacote atualizado foram testados pelo usuário com um pacote real do fornecedor; as novas funcionalidades de integridade e rollback ainda dependem de validação em Windows. Não houve homologação de publicação/rollback com o Apollo em uso.
 
-**Aplicando o kit incremental:** consulte [`KIT_06_VERSAO_FINAL.md`](../KIT_06_VERSAO_FINAL.md). O ZIP do Kit 06 altera somente o necessário sobre a v0.5.0, diretamente na raiz do projeto.
+**Aplicando o kit incremental:** consulte [guia de comandos](../comandos/README.md). O ZIP do Kit 06 altera somente o necessário sobre a v0.5.0, diretamente na raiz do projeto.
 
 ## 1. Instalar
 
@@ -94,7 +96,7 @@ A tarefa roda com permissões limitadas da **conta logada que ativou o recurso**
 
 Ao salvar o intervalo nas configurações, clique **Automação > Ativar / Atualizar** para aplicar a alteração ao Windows. O lock do aplicativo e a configuração `IgnoreNew` impedem execuções simultâneas. A última execução fica registrada em `agendamento_ultimo.json` e no histórico.
 
-Para comandos, instruções de aplicação e cuidados de produção, consulte [`KIT_03_AUTOMACAO_WINDOWS.md`](../KIT_03_AUTOMACAO_WINDOWS.md).
+Para comandos, instruções de aplicação e cuidados de produção, consulte [guia de comandos](../comandos/README.md).
 
 ## 6. Arquivos e histórico
 
@@ -120,7 +122,7 @@ Os testes usam um servidor HTTP local com ZIPs minúsculos, em vez de baixar o p
 
 A interface mostra o número da versão do aplicativo e os dados de Status, Configurações, Automação e Histórico em painéis compactos. O botão **Copiar diagnóstico** reúne referências locais para suporte, sem URL do fornecedor nem `ETag`.
 
-O diretório `empacotamento/` contém uma entrada de PyInstaller, dependências de build, script PowerShell para executar testes/empacotar no Windows e script Inno Setup 6. O instalador não é produzido neste ZIP: **o build e sua homologação em Windows ainda estão pendentes**. Consulte `KIT_04_INTERFACE_INSTALADOR.md` para o procedimento, limites e migração do agendamento existente.
+O diretório `empacotamento/` contém uma entrada de PyInstaller, dependências de build, script PowerShell para executar testes/empacotar no Windows e script Inno Setup 6. O instalador não é produzido neste ZIP: **o build e sua homologação em Windows ainda estão pendentes**. Consulte [guia de comandos](../comandos/README.md) para o procedimento, limites e migração do agendamento existente.
 
 ## 9. Antes da implantação real
 
@@ -139,9 +141,9 @@ O ícone da bandeja **não substitui** o Agendador de Tarefas. Usa `pystray` e `
 
 O menu permite abrir a interface, verificar atualizações **sem baixar**, consultar histórico, entrar nas configurações e sair da bandeja. Sair **não interrompe nem desativa** o Agendador. Uma tentativa de abrir uma segunda bandeja da mesma configuração não cria outro ícone.
 
-A criação futura de executável já prevê embutir `assets/icons/`, o `.ico` e os módulos pystray; consulte `KIT_05_BANDEJA_WINDOWS.md` antes de compilar. O instalador Windows ainda não foi homologado. O início junto ao Windows é opcional e **não** é ativado apenas por aplicar este patch.
+A criação futura de executável já prevê embutir `assets/icons/`, o `.ico` e os módulos pystray; consulte [guia de comandos](../comandos/README.md) antes de compilar. O instalador Windows ainda não foi homologado. O início junto ao Windows é opcional e **não** é ativado apenas por aplicar este patch.
 
 
 ## Kit 06 — v1.0.0: versão candidata a instalação Windows
 
-Consulte [`KIT_06_VERSAO_FINAL.md`](../KIT_06_VERSAO_FINAL.md) para instruções de compilação em Windows, migração voluntária da tarefa agendada Python para o executável, roteiro de testes e limitações de homologação. O script `empacotamento/GERAR_INSTALADOR_WINDOWS.cmd` cria o instalador apenas se PyInstaller e Inno Setup puderem ser executados em Windows. O ZIP incremental **não contém instalador `.exe` pré-compilado**.
+Consulte [guia de comandos](../comandos/README.md) para instruções de compilação em Windows, migração voluntária da tarefa agendada Python para o executável, roteiro de testes e limitações de homologação. O script `empacotamento/GERAR_INSTALADOR_WINDOWS.cmd` cria o instalador apenas se PyInstaller e Inno Setup puderem ser executados em Windows. O ZIP incremental **não contém instalador `.exe` pré-compilado**.

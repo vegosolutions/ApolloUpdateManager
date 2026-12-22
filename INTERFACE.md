@@ -49,13 +49,13 @@ Leitura dos últimos eventos do arquivo de log local, botão **Atualizar histór
 
 ## Kit 03 — aba Automação
 
-A interface agora inclui **Automação** entre Configurações e Histórico. Mostra status da tarefa do Windows, próxima execução, última execução e resultado da última rotina silenciosa. Os botões compactos **Ativar / Atualizar**, **Executar agora** e **Desativar** usam o Agendador do Windows. A criação exige confirmação explícita, e salvar Configurações não ativa a tarefa sozinho. A sessão Windows do usuário que ativou a automação deve estar conectada no piloto; consulte `KIT_03_AUTOMACAO_WINDOWS.md`.
+A interface agora inclui **Automação** entre Configurações e Histórico. Mostra status da tarefa do Windows, próxima execução, última execução e resultado da última rotina silenciosa. Os botões compactos **Ativar / Atualizar**, **Executar agora** e **Desativar** usam o Agendador do Windows. A criação exige confirmação explícita, e salvar Configurações não ativa a tarefa sozinho. A sessão Windows do usuário que ativou a automação deve estar conectada no piloto; consulte [guia de comandos](comandos/README.md).
 
 ## Kit 04 — interface revisada (v0.4.0)
 
 A aba **Status** exibe o estado principal e a barra de progresso no primeiro painel, seguido das informações da atualização em um quadro compacto. As quatro operações anteriores permanecem presentes. Um novo botão **Copiar diagnóstico** gera um resumo local para suporte (sem incluir URLs ou ETag). **Configurações** e **Automação** receberam campos organizados e mensagens de cautela mais legíveis; **Histórico** mantém os logs locais. A interface continua usando apenas `tkinter/ttk`.
 
-O Kit 04 também traz os arquivos para criar um executável `onedir` com PyInstaller e um instalador com Inno Setup. Esses produtos precisam ser compilados e testados no Windows antes da distribuição. Veja `KIT_04_INTERFACE_INSTALADOR.md`.
+O Kit 04 também traz os arquivos para criar um executável `onedir` com PyInstaller e um instalador com Inno Setup. Esses produtos precisam ser compilados e testados no Windows antes da distribuição. Veja [guia de comandos](comandos/README.md).
 
 ## Kit 05 — Bandeja do Windows
 
