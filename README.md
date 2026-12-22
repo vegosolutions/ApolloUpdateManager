@@ -1,5 +1,7 @@
 # Apollo Update Manager
 
+![Apollo Update Manager](design/ApolloUpdateManager-github.png)
+
 [English](README.en-US.md) · [Releases](https://github.com/vegosolutions/ApolloUpdateManager/releases)
 
 Gerenciador Windows para baixar e preparar atualizações do Linx DMS Desktop a partir de uma URL central. Inclui interface, agendamento, histórico, auditoria local e autoatualização assinada.
