@@ -1,0 +1,4 @@
+requests>=2.32,<3
+cryptography>=44,<52
+Pillow>=10.4,<13
+pystray>=0.19.5,<0.20

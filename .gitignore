@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.log
+*.part
+config.json
+estado.json
+config_remota_cache.json
+cache/
+
+manifesto_local.json
+manifesto_backup.json
+historico.log.*
+agendamento_ultimo.json
+
+# Artefatos locais de empacotamento (não distribuir via patches)
+build/
+dist/
+*.spec
+
+.venv-build/
+
+# Índice, chaves e dados locais
+.codegraph/
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+aum_updates/
+aum_remoto_cache.json
+aum_tentativa.json
+aum_swap.*
+*.lock
