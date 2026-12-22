@@ -1,6 +1,6 @@
-# Apollo Update Manager
+# Linx DMS Apollo Update Manager
 
-![Apollo Update Manager](design/ApolloUpdateManager-github.png)
+![Linx DMS Apollo Update Manager](design/ApolloUpdateManager-github.png)
 
 [Português](README.md) · [Releases](https://github.com/vegosolutions/ApolloUpdateManager/releases)
 

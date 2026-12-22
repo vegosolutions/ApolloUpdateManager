@@ -1,4 +1,4 @@
-# Interface — Apollo Update Manager
+# Interface — Linx DMS Apollo Update Manager
 
 ## Diretrizes
 

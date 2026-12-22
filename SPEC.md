@@ -1,6 +1,6 @@
 # Especificação técnica
 
-O Apollo Update Manager consulta um JSON central, verifica o pacote DMS e prepara uma cópia local em uma pasta exclusiva. A publicação usa uma área temporária e preserva um backup da versão anterior.
+O Linx DMS Apollo Update Manager consulta um JSON central, verifica o pacote DMS e prepara uma cópia local em uma pasta exclusiva. A publicação usa uma área temporária e preserva um backup da versão anterior.
 
 ## Requisitos
 

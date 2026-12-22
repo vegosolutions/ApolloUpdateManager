@@ -6,7 +6,7 @@ Novas instalações usam a pasta de programas do usuário para permitir atualiza
 
 ## Objetivo
 
-O Apollo Update Manager (AUM) consulta o JSON central para descobrir uma versão mais recente de si mesmo, baixa o pacote e aplica a atualização no Windows. A atualização do AUM é independente da atualização do Linx DMS Desktop.
+O Linx DMS Apollo Update Manager (AUM) consulta o JSON central para descobrir uma versão mais recente de si mesmo, baixa o pacote e aplica a atualização no Windows. A atualização do AUM é independente da atualização do Linx DMS Desktop.
 
 ## Contrato do JSON central
 

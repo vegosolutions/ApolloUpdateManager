@@ -1,6 +1,6 @@
 > Documento histórico do Kit 06. Para uso da versão atual, consulte o README principal e o guia de comandos.
 
-# Apollo Update Manager — v1.0.0 (Kit 06 — preparação de instalação)
+# Linx DMS Apollo Update Manager — v1.0.0 (Kit 06 — preparação de instalação)
 
 Aplicativo Python/Windows para verificar o ZIP de atualização do Apollo Desktop na origem, baixar **somente quando o pacote mudou**, retomar uma transferência interrompida, extrair em uma pasta temporária e publicar na pasta local `C:\Apollo\Atualiza`.
 
